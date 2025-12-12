@@ -1,4 +1,3 @@
-# views.py в Django сервисе
 from datetime import datetime
 import time
 import random
